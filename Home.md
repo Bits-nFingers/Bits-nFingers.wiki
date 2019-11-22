@@ -4,7 +4,7 @@ Estudiantes:
 1. Paola Rivas
 1. Sergio Bellott
 1. Jürgen Ruegenberg
-# Descripción del proyecto 10%
+# Descripción del proyecto 
 * Introducción
 * Objetivo del proyecto
 * Requerimientos Generales
@@ -21,7 +21,7 @@ Estudiantes:
 * Mockups [Caso de Uso 1]
 * Mockups [Caso de Uso 2]
 * Mockups [Caso de Uso N]
-# Arquitectura de Software 20%
+# Arquitectura de Software 
 * Introducción
 * Arquitectura General
 	* Diagrama
