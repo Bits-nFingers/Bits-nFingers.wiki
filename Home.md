@@ -1,9 +1,11 @@
 ![upb](https://user-images.githubusercontent.com/37807383/69438516-8b442b00-0d1b-11ea-8464-b01dc4b6f648.jpg)
+
 Estudiantes: 
 1. Andrea Aguilar
 1. Paola Rivas
 1. Sergio Bellott
 1. Jürgen Ruegenberg
+
 # Descripción del proyecto 
 * Introducción
 * Objetivo del proyecto
