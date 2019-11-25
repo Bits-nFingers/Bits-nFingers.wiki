@@ -11,9 +11,16 @@ La arquitectura de funcionalidad del sistema sobre un sistema de almacenes para 
 
 ![Front-End](https://user-images.githubusercontent.com/37807383/69563066-cac27f80-0f86-11ea-8e00-c6fbf3ec355f.png)
 
-**Tecnologías**
+**Herramientas**
 
-*Android Studio
+* Android Studio
 
 # Arquitectura Back-End
+
+![BackEnd](https://user-images.githubusercontent.com/37807383/69563858-483abf80-0f88-11ea-88ab-1bed2119d135.png)
+
+**Herramientas**
+
+* Android Studio
+* MongoDB
 
