@@ -17,7 +17,7 @@ La arquitectura de funcionalidad del sistema sobre un sistema de almacenes para 
 
 # Arquitectura Back-End
 
-![BackEnd](https://user-images.githubusercontent.com/37807383/69563858-483abf80-0f88-11ea-88ab-1bed2119d135.png)
+![BackEnd (1)](https://user-images.githubusercontent.com/37807383/69564119-c0a18080-0f88-11ea-99c7-8efaa6fb513f.png)
 
 **Herramientas**
 
