@@ -13,6 +13,8 @@ La arquitectura de funcionalidad del sistema sobre un sistema de almacenes para 
 
 ![empleado](https://user-images.githubusercontent.com/43442792/69594024-6a0c6480-0fd1-11ea-8698-263a35e6968d.png)
 
+![Tecnico](https://user-images.githubusercontent.com/43442792/69595098-ed7b8500-0fd4-11ea-9284-c215648d6da1.png)
+
 # Arquitectura Front-End
 
 ![Front-End](https://user-images.githubusercontent.com/37807383/69563066-cac27f80-0f86-11ea-8e00-c6fbf3ec355f.png)
