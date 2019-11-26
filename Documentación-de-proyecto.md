@@ -40,6 +40,13 @@
 * INCORPORAR IMÁGENES DIGITALIZADAS DE TODOS LOS MATERIALES E INSUMOS PARA SU MEJOR ASIGNACIÓN y BÚSQUEDA
 * REGISTRO DE UBICACIÓN DE MATERIALES
 
+**Usuarios**
+
+* Responsable de almacén
+* Personal
+* Técnico
+* Responsable de Inventarios
+
 # Requerimientos Generales
 
 **Back-end**
